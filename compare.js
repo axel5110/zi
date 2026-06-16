@@ -85,7 +85,7 @@
       render(data.results || [], fuel, data.meta || {});
     }catch(error){
       console.error(error);
-      status.textContent = "Erreur de chargement. Vérifie que _worker.js est bien à la racine et que le projet est Cloudflare Pages.";
+      status.textContent = "Erreur de chargement. Vérifie que server.js et wrangler.jsonc sont bien à la racine.";
     }
   }
 

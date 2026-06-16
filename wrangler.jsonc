@@ -1,8 +1,8 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "carburio-site",
+  "name": "zi",
   "compatibility_date": "2026-06-16",
-  "main": "_worker.js",
+  "main": "server.js",
   "assets": {
     "directory": "."
   },
